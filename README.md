@@ -90,7 +90,9 @@ streamlit run ui.py
 ## 📸 Demo
 
 A demo video is available in this repository.
+## 📸 Demo
 
+🎥 [Watch the Demo on LinkedIn](https://www.linkedin.com/posts/leena-pudi-557091298_python-ai-generativeai-ugcPost-7480138188184023040-BeXI/)
 ---
 
 ## 🔮 Future Improvements
